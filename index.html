@@ -4,110 +4,125 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio - Haura Nadhifa Azmi</title>
+    <!-- Menghubungkan Google Fonts (Montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Menghubungkan CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- 1. Semantic Header & Navigation -->
+    <!-- Header & Navigasi Flexbox -->
     <header>
-        <h1>Portofolio Pribadi</h1>
-        <nav>
-            <ul>
-                <li><a href="#hero">Beranda</a></li>
-                <li><a href="#about">Tentang Saya</a></li>
-                <li><a href="#skills">Keterampilan</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </nav>
+        <div class="container navbar">
+            <h1 class="logo">Haura.dev</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#skills">Skill</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <!-- Konten Utama -->
-    <main>
+    <main class="container">
 
-        <!-- 2. Hero Section -->
-        <section id="hero">
-            <img src="foto-profil.PNG" alt="Foto Profil Haura Nadhifa Azmi" width="180">
-            <h2>Haura Nadhifa Azmi</h2>
-            <p>Mahasiswi Sistem Informasi UIN Syarif Hidayatullah Jakarta | Aspiring Tech Entrepreneur &amp; Web Developer</p>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <img src="foto-profil.png" alt="Foto Profil Haura Nadhifa Azmi" class="profile-img">
+            <div class="hero-text">
+                <h2>Haura Nadhifa Azmi</h2>
+                <p class="tagline">Mahasiswi Sistem Informasi UIN Syarif Hidayatullah Jakarta | Aspiring Tech Entrepreneur &amp; Web Developer</p>
+                <a href="#projects" class="btn-primary">Lihat Proyek Saya</a>
+            </div>
         </section>
 
-        <hr>
-
-        <!-- 3. About Section -->
-        <section id="about">
+        <!-- About Section -->
+        <section id="about" class="card-section">
             <h2>Tentang Saya</h2>
             <p>
                 Halo! Saya Haura Nadhifa Azmi, mahasiswi semester 1 Program Studi Sistem Informasi di Fakultas Sains dan Teknologi, UIN Syarif Hidayatullah Jakarta. 
                 Saya memiliki ketertarikan besar dalam pengembangan web, pemrograman dasar, serta membangun solusi digital yang bermanfaat untuk dunia bisnis. 
-                Melalui Tech Class Web Dev HITLAB 2026, saya termotivasi untuk menguasai fondasi pengembangan website dari nol agar kelak dapat membangun produk teknologi dan usaha berbasis digital secara mandiri.
+                Melalui Tech Class Web Dev HITLAB 2026, saya terus mengasah kemampuan front-end dan back-end agar kelak dapat menciptakan produk teknologi secara mandiri.
             </p>
         </section>
 
-        <hr>
-
-        <!-- 4. Tabel Skill -->
-        <section id="skills">
-            <h2>Daftar Keterampilan (Skills)</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>Nama Skill</th>
-                        <th>Tingkat Kemahiran</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>HTML5 &amp; Struktur Web</td>
-                        <td>Intermediate</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Pemrograman Dasar (C &amp; Python)</td>
-                        <td>Basic</td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>Git, GitHub &amp; Netlify Deployment</td>
-                        <td>Intermediate</td>
-                    </tr>
-                    <tr>
-                        <td>4</td>
-                        <td>Desain Visual (Canva)</td>
-                        <td>Intermediate</td>
-                    </tr>
-                </tbody>
-            </table>
+        <!-- Section Skill (Kartu Skill) -->
+        <section id="skills" class="card-section">
+            <h2>Keterampilan (Skills)</h2>
+            <div class="grid-container">
+                <div class="skill-card">
+                    <h3>HTML5 &amp; CSS3</h3>
+                    <span class="badge">Intermediate</span>
+                    <p>Membangun struktur web semantik dan tata letak responsif dengan Flexbox &amp; Grid.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Pemrograman C &amp; Python</h3>
+                    <span class="badge">Basic</span>
+                    <p>Menulis logika algoritma dasar, perulangan, dan struktur data sederhana.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Git, GitHub &amp; Netlify</h3>
+                    <span class="badge">Intermediate</span>
+                    <p>Mengelola version control kode sumber dan melakukan deployment web statis.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Desain Visual (Canva)</h3>
+                    <span class="badge">Advance</span>
+                    <p>Merancang aset presentasi, UI mockup sederhana, dan konten digital kreatif.</p>
+                </div>
+            </div>
         </section>
 
-        <hr>
+        <!-- Section Proyek (Minimal 3 Kartu Proyek) -->
+        <section id="projects" class="card-section">
+            <h2>Proyek Pilihan</h2>
+            <div class="grid-container">
+                <article class="project-card">
+                    <h3>1. Interactive Apology Web</h3>
+                    <p>Halaman web interaktif personal yang dibangun menggunakan HTML, CSS, dan JavaScript serta dideploy menggunakan GitHub dan Netlify lengkap dengan akses QR Code.</p>
+                    <a href="https://github.com/hauraami1-cmd" target="_blank" class="btn-link">Lihat Kode &rarr;</a>
+                </article>
 
-        <!-- 5. Form Kontak -->
-        <section id="contact">
+                <article class="project-card">
+                    <h3>2. Website Portofolio HITLAB</h3>
+                    <p>Website profil dan portofolio pribadi responsif sebagai bagian dari proyek Tech Class Web Dev 2026 HIMSI UIN Jakarta menggunakan semantic HTML dan CSS Grid.</p>
+                    <a href="https://hauraami1-cmd.github.io/portofolio-hitlab/" target="_blank" class="btn-link">Kunjungi Situs &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>3. Program Dasar Algoritma</h3>
+                    <p>Kumpulan latihan pemrograman terstruktur menggunakan bahasa C dan Python untuk menyelesaikan studi kasus mata kuliah Dasar-Dasar Pemrograman.</p>
+                    <a href="https://github.com/hauraami1-cmd" target="_blank" class="btn-link">Lihat Repositori &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Form Kontak -->
+        <section id="contact" class="card-section">
             <h2>Hubungi Saya</h2>
-            <form action="#" method="post">
-                <div>
-                    <label for="nama">Nama:</label><br>
+            <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="nama">Nama</label>
                     <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
                 </div>
-                <br>
-                <div>
-                    <label for="email">Email:</label><br>
+                <div class="form-group">
+                    <label for="email">Email</label>
                     <input type="email" id="email" name="email" placeholder="nama@email.com" required>
                 </div>
-                <br>
-                <div>
-                    <label for="pesan">Pesan:</label><br>
-                    <textarea id="pesan" name="pesan" rows="5" cols="35" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                <div class="form-group">
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
                 </div>
-                <br>
-                <button type="submit">Submit</button>
+                <button type="submit" class="btn-primary">Kirim Pesan</button>
             </form>
         </section>
 
     </main>
-
-    <hr>
 
     <!-- Footer -->
     <footer>
