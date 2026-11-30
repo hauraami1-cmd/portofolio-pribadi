@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio - Haura Nadhifa Azmi</title>
-    <!-- Menghubungkan Google Fonts (Montserrat) -->
+    <!-- Google Fonts (Montserrat) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <!-- Menghubungkan CSS Eksternal -->
+    <!-- CSS Eksternal -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,7 +17,7 @@
     <header>
         <div class="container navbar">
             <h1 class="logo">Haura.dev</h1>
-            <nav>
+            <nav class="nav-wrapper">
                 <ul class="nav-links">
                     <li><a href="#hero">Beranda</a></li>
                     <li><a href="#about">Tentang</a></li>
@@ -25,6 +25,8 @@
                     <li><a href="#projects">Proyek</a></li>
                     <li><a href="#contact">Kontak</a></li>
                 </ul>
+                <!-- 1. Tombol Dark Mode Toggle -->
+                <button id="theme-toggle" class="btn-theme" type="button">🌙 Dark Mode</button>
             </nav>
         </div>
     </header>
@@ -33,7 +35,7 @@
 
         <!-- Hero Section -->
         <section id="hero" class="hero-section">
-            <img src="foto-profil.PNG" alt="Foto Profil Haura Nadhifa Azmi" class="profile-img">
+            <img src="foto-profil.png" alt="Foto Profil Haura Nadhifa Azmi" class="profile-img">
             <div class="hero-text">
                 <h2>Haura Nadhifa Azmi</h2>
                 <p class="tagline">Mahasiswi Sistem Informasi UIN Syarif Hidayatullah Jakarta | Aspiring Tech Entrepreneur &amp; Web Developer</p>
@@ -44,14 +46,14 @@
         <!-- About Section -->
         <section id="about" class="card-section">
             <h2>Tentang Saya</h2>
-            <p>
+            <p class="about-box">
                 Halo! Saya Haura Nadhifa Azmi, mahasiswi semester 1 Program Studi Sistem Informasi di Fakultas Sains dan Teknologi, UIN Syarif Hidayatullah Jakarta. 
                 Saya memiliki ketertarikan besar dalam pengembangan web, pemrograman dasar, serta membangun solusi digital yang bermanfaat untuk dunia bisnis. 
                 Melalui Tech Class Web Dev HITLAB 2026, saya terus mengasah kemampuan front-end dan back-end agar kelak dapat menciptakan produk teknologi secara mandiri.
             </p>
         </section>
 
-        <!-- Section Skill (Kartu Skill) -->
+        <!-- Section Skill -->
         <section id="skills" class="card-section">
             <h2>Keterampilan (Skills)</h2>
             <div class="grid-container">
@@ -72,13 +74,13 @@
                 </div>
                 <div class="skill-card">
                     <h3>Desain Visual (Canva)</h3>
-                    <span class="badge">Intermediate</span>
+                    <span class="badge">Advance</span>
                     <p>Merancang aset presentasi, UI mockup sederhana, dan konten digital kreatif.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Section Proyek (Minimal 3 Kartu Proyek) -->
+        <!-- Section Proyek -->
         <section id="projects" class="card-section">
             <h2>Proyek Pilihan</h2>
             <div class="grid-container">
@@ -105,7 +107,7 @@
         <!-- Form Kontak -->
         <section id="contact" class="card-section">
             <h2>Hubungi Saya</h2>
-            <form action="#" method="post" class="contact-form">
+            <form id="contact-form" class="contact-form">
                 <div class="form-group">
                     <label for="nama">Nama</label>
                     <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
@@ -119,6 +121,9 @@
                     <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
                 </div>
                 <button type="submit" class="btn-primary">Kirim Pesan</button>
+
+                <!-- 2. Wadah Pesan Konfirmasi Form (Muncul saat disubmit) -->
+                <div id="form-feedback" class="feedback-message" hidden></div>
             </form>
         </section>
 
@@ -129,5 +134,7 @@
         <p>&copy; 2026 Haura Nadhifa Azmi - Tech Class Web Dev HITLAB.</p>
     </footer>
 
+    <!-- 4. Menghubungkan JavaScript Eksternal tepat sebelum penutup </body> -->
+    <script src="script.js"></script>
 </body>
 </html>
